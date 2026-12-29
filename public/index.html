@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-  <title>Maya</title>
-  <meta name="description" content="Maya is an AI you can chat and flirt with. For adults only.">
+  <title>Lily</title>
+  <meta name="description" content="Lily is an AI you can chat and flirt with. For adults only.">
   <meta name="rating" content="adult">
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="/favicon.png" type="image/png">
@@ -15,7 +15,7 @@
   <section class="card" id="gate" aria-labelledby="gate-title">
     <img class="avatar large" src="/avatar.webp" alt="">
     <h1 id="gate-title">Enter your date of birth</h1>
-    <p>Maya is an AI, not a real person, and she's only for people aged 18 or over. We save whether you're old enough, not your date of birth.</p>
+    <p>Lily is an AI, not a real person, and she's only for people aged 18 or over. We save whether you're old enough, not your date of birth.</p>
     <form id="gate-form">
       <fieldset>
         <legend class="visually-hidden">Date of birth</legend>
@@ -29,13 +29,13 @@
   </section>
 
   <section class="card" id="blocked" aria-labelledby="blocked-title">
-    <h1 id="blocked-title">Maya is only for adults</h1>
+    <h1 id="blocked-title">Lily is only for adults</h1>
     <p>You need to be 18 or over to chat here.</p>
     <p>If something is troubling you, you can talk to a real person for free. In India, call Childline on <a href="tel:1098">1098</a> or Tele-MANAS on <a href="tel:14416">14416</a>.</p>
   </section>
 
   <section class="card" id="offline" aria-labelledby="offline-title">
-    <h1 id="offline-title">Can't reach Maya</h1>
+    <h1 id="offline-title">Can't reach Lily</h1>
     <p>Check your internet connection, then reload the page.</p>
     <button class="primary" type="button" id="reload">Reload</button>
   </section>
@@ -46,7 +46,7 @@
       <div class="thread-row">
         <img class="avatar" src="/avatar.webp" alt="">
         <div>
-          <strong>Maya</strong>
+          <strong>Lily</strong>
           <p id="preview"></p>
         </div>
       </div>
@@ -56,7 +56,7 @@
       <header>
         <img class="avatar" src="/avatar.webp" alt="">
         <div>
-          <h1>Maya</h1>
+          <h1>Lily</h1>
           <p>AI, not a real person</p>
         </div>
         <button class="icon" type="button" id="details-button" aria-label="Chat details">
@@ -67,12 +67,12 @@
       <div class="scroller" id="scroller">
         <div class="intro">
           <img class="avatar large" src="/avatar.webp" alt="">
-          <strong>Maya</strong>
+          <strong>Lily</strong>
           <p>An AI you can flirt with. Adults only.</p>
         </div>
-        <ol id="messages" role="log" aria-live="polite" aria-label="Chat with Maya"></ol>
+        <ol id="messages" role="log" aria-live="polite" aria-label="Chat with Lily"></ol>
         <p class="typing" id="typing" hidden>
-          <span class="visually-hidden">Maya is typing</span>
+          <span class="visually-hidden">Lily is typing</span>
           <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
         </p>
       </div>
@@ -80,7 +80,7 @@
       <form class="composer" id="composer">
         <p class="error" id="chat-error" role="alert"></p>
         <div class="pill">
-          <label class="visually-hidden" for="text">Message Maya</label>
+          <label class="visually-hidden" for="text">Message Lily</label>
           <textarea id="text" rows="1" maxlength="1000" placeholder="Message..." enterkeyhint="send"></textarea>
           <button class="send" type="submit" id="send">Send</button>
           <button class="icon" type="button" id="heart" aria-label="Send a heart">
@@ -93,7 +93,7 @@
 
   <dialog class="sheet" id="details" aria-labelledby="details-title">
     <h2 id="details-title">Details</h2>
-    <p>Maya is an AI for adults. She keeps your recent messages and turns older ones into short notes, so she can remember you.</p>
+    <p>Lily is an AI for adults. She keeps your recent messages and turns older ones into short notes, so she can remember you.</p>
     <p>Chats are stored on Cloudflare and aren't end-to-end encrypted, so don't share passwords or anything very private. To limit misuse, we also keep a scrambled code for your internet connection for a day or two.</p>
     <form method="dialog">
       <button class="danger" type="button" id="delete">Delete chat</button>
@@ -103,7 +103,7 @@
 
   <dialog class="sheet" id="confirm" aria-labelledby="confirm-title">
     <h2 id="confirm-title">Delete this chat?</h2>
-    <p>This deletes your messages and everything Maya remembers about you. You can't undo it.</p>
+    <p>This deletes your messages and everything Lily remembers about you. You can't undo it.</p>
     <form method="dialog">
       <button class="danger" type="button" id="confirm-delete">Delete chat</button>
       <button autofocus>Cancel</button>

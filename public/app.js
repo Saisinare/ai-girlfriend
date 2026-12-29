@@ -3,7 +3,7 @@ const [list, typing, text, scroller] = [$("messages"), $("typing"), $("text"), $
 const sendButtons = [$("send"), $("heart")];
 const ONLY_EMOJI = /^(?:\p{Extended_Pictographic}|\p{Emoji_Modifier}|\uFE0F|\u200D|\s)+$/u;
 
-const GREETING = "Hi, I'm Maya 😊 I'll remember what you tell me. What should I call you?";
+const GREETING = "Hi, I'm Lily 😊 I'll remember what you tell me. What should I call you?";
 let failedMessages = []; // his unanswered message and the error reply, removed when he sends again
 
 const show = (view) => (document.body.dataset.view = view);
@@ -14,7 +14,7 @@ function addMessage(who, content) {
   item.className = who;
   const speaker = document.createElement("span");
   speaker.className = "visually-hidden";
-  speaker.textContent = who === "him" ? "You: " : "Maya: ";
+  speaker.textContent = who === "him" ? "You: " : "Lily: ";
   const bubble = document.createElement("div");
   bubble.className = "bubble";
   bubble.append(speaker, content);
@@ -46,8 +46,8 @@ function openChat(messages) {
   list.replaceChildren();
   failedMessages = [];
   show("chat");
-  if (messages.length === 0) addMessage("maya", GREETING);
-  for (const { role, content } of messages) addMessage(role === "user" ? "him" : "maya", content);
+  if (messages.length === 0) addMessage("her", GREETING);
+  for (const { role, content } of messages) addMessage(role === "user" ? "him" : "her", content);
   scrollDown();
   // On touch screens this would open the keyboard and cover the chat.
   if (matchMedia("(hover: hover)").matches) text.focus();
@@ -76,7 +76,7 @@ $("gate-form").addEventListener("submit", async (event) => {
     else if (status === "blocked") show("blocked");
     else error.textContent = "That date doesn't exist. Check the day, month and year.";
   } catch {
-    error.textContent = "Can't reach Maya. Check your connection and try again.";
+    error.textContent = "Can't reach Lily. Check your connection and try again.";
   }
   button.disabled = false;
 });
@@ -109,7 +109,7 @@ async function sendMessage(message) {
     const { reply, failed, status } = await post(message);
     setTyping(false);
     if (status === "blocked") return show("blocked");
-    const answer = addMessage("maya", reply);
+    const answer = addMessage("her", reply);
     if (failed) giveBack(sent, answer);
   } catch {
     setTyping(false);

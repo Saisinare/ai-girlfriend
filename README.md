@@ -1,6 +1,6 @@
 # AI girlfriend (18+)
 
-Maya, a flirty but non-explicit AI companion. The app runs on Cloudflare Workers, the model on Workers AI, and the
+Lily, a flirty but non-explicit AI companion. The app runs on Cloudflare Workers, the model on Workers AI, and the
 memory in a D1 database.
 
 ## The website

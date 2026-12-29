@@ -18,7 +18,7 @@ for await (const text of createInterface({ input: process.stdin })) {
         body: JSON.stringify({ userId, text }),
       });
       const { reply, error } = await response.json();
-      console.log(`maya: ${reply ?? `[error] ${error}`}\n`);
+      console.log(`lily: ${reply ?? `[error] ${error}`}\n`);
     } catch {
       console.log("[error] Can't reach the server. Is `npm run dev` running?\n");
     }

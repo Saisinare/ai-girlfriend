@@ -81,18 +81,18 @@ body[data-view="chat"] .messenger { display: grid; }
 #messages li { position: relative; max-width: min(564px, 78%); }
 .bubble { padding: 8px 13px; border-radius: 19px; white-space: pre-wrap; overflow-wrap: anywhere; text-wrap: pretty; }
 
-.maya { align-self: start; padding-left: 38px; }
-.maya .bubble { background: var(--bubble); }
-.maya:not(:has(+ .maya))::before { content: ""; position: absolute; left: 0; bottom: 2px; width: 28px; height: 28px; border-radius: 50%; background: url("/avatar.webp") center / cover; }
-.maya:has(+ .maya) .bubble { border-bottom-left-radius: 5px; }
-.maya + .maya .bubble { border-top-left-radius: 5px; }
+.her { align-self: start; padding-left: 38px; }
+.her .bubble { background: var(--bubble); }
+.her:not(:has(+ .her))::before { content: ""; position: absolute; left: 0; bottom: 2px; width: 28px; height: 28px; border-radius: 50%; background: url("/avatar.webp") center / cover; }
+.her:has(+ .her) .bubble { border-bottom-left-radius: 5px; }
+.her + .her .bubble { border-top-left-radius: 5px; }
 
 /* The gradient is fixed to the screen, so bubbles change colour as they scroll. */
 .him { align-self: end; }
 .him .bubble { color: #fff; background: linear-gradient(#a527c9, #7a3bf2 45%, #3f56f5) fixed; }
 .him:has(+ .him) .bubble { border-bottom-right-radius: 5px; }
 .him + .him .bubble { border-top-right-radius: 5px; }
-.maya + .him, .him + .maya { margin-top: 12px; }
+.her + .him, .him + .her { margin-top: 12px; }
 
 #messages .emoji .bubble { padding: 2px 0; background: none; font-size: 2.75rem; line-height: 1.15; }
 #messages .failed .bubble { opacity: .55; }

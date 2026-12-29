@@ -6,7 +6,7 @@ import { connectionId } from "./connection.js";
 import { blockConnection, getHistory, getStatus, isConnectionBlocked } from "./memory.js";
 import { REPLIES } from "./safety.js";
 
-const COOKIE = "maya_session";
+const COOKIE = "maya_session"; // her old name; changing it would lose everyone's chats
 const ONE_YEAR = 365 * 24 * 60 * 60;
 const AGE_RETRY_TIME = 24 * 60 * 60 * 1000; // after someone is blocked for their age
 
