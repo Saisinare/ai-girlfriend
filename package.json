@@ -1,0 +1,17 @@
+{
+  "name": "ai-girlfriend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "wrangler dev",
+    "dev:ollama": "wrangler dev --local --var LLM_URL:http://127.0.0.1:11434/v1 --var MODEL:qwen3.5:4b",
+    "deploy": "wrangler deploy",
+    "chat": "node scripts/chat.mjs",
+    "test": "node --test test/safety.test.js test/worker.test.js"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}

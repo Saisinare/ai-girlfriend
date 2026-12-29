@@ -1,0 +1,26 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ai-girlfriend",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  // The website.
+  "assets": { "directory": "./public" },
+  // The model always runs on Cloudflare, even during local development.
+  "ai": { "binding": "AI", "remote": true },
+  // The live database. `npm run dev` uses a separate local SQLite file under .wrangler/ instead.
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "ai-girlfriend-db",
+      "database_id": "b86efad8-5ca3-4bf0-b4af-c722cf8deba3",
+      "preview_database_id": "replace-when-deploying" // names the local file, so keep it
+    }
+  ],
+  "vars": {
+    "MODEL": "@cf/google/gemma-4-26b-a4b-it",
+    "DAILY_LIMIT": "150",
+    "REPLY_TIMEOUT_SECONDS": "15"
+  }
+}

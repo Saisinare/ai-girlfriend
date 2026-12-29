@@ -1,0 +1,3 @@
+# Copied to .dev.vars by `npm run setup`, which fills in a random secret.
+# Anything that calls /api/chat must send it, so strangers can't use up your free quota.
+APP_SECRET=
